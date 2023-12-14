@@ -1,7 +1,7 @@
 # SPARQL queries for live retrieval of resources from the index.
 
 ## L1 query
-```
+```sparql
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ejprd: <http://purl.org/ejp-rd/vocabulary/>
@@ -67,7 +67,7 @@ SELECT * WHERE {
 ```
 
 ## L2 query (draft)
-```
+```sparql
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ejprd: <http://purl.org/ejp-rd/vocabulary/>
